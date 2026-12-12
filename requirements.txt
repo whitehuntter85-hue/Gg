@@ -6,4 +6,3 @@ httpx
 protobuf==7.36.2
 protobuf-decoder
 urllib3
-EOF
